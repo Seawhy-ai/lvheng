@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 0,
-  "contentUpdatedAt": "2026-11-28T10:30:25.028792+00:00",
-  "latestPublishedAt": "2026-11-28",
-  "updatedAt": "2026-11-29T07:32:47.005710+00:00",
+  "newArticleCount": 1,
+  "contentUpdatedAt": "2026-11-29T16:31:44.787872+00:00",
+  "latestPublishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29T16:31:44.787872+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -13,6 +13,23 @@
   "partial": false,
   "failedPages": 0,
   "articles": [
+    {
+      "id": "cn-83d4f26dac5c37658fe4",
+      "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
+      "category": "公共安全",
+      "publishedAt": "2026-11-29",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
+      "imageCheckedAt": "2026-11-29T16:31:48.300835+00:00",
+      "thumbnail": "data/news-images/cn-83d4f26dac5c37658fe4.jpg",
+      "thumbnailKind": "article"
+    },
     {
       "id": "cn-e1aeb613fb1aae15500f",
       "title": "兰州大学：“交费包过”“不用上课”等为虚假宣传 保留追责权利",
@@ -2035,23 +2052,6 @@
       "imageCheckedAt": "2026-10-28T05:46:56.393541+00:00",
       "thumbnail": "data/news-images/cn-d18552a4627cb6d8d59d.jpg",
       "thumbnailKind": "photo"
-    },
-    {
-      "id": "cn-77bbb69d2b22a971cbb5",
-      "title": "“视频面试”却被下单名酒等贵重物品 警方揭秘新型求职诈骗",
-      "category": "公共安全",
-      "publishedAt": "2026-10-28",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/fz/2026/10-28/10722276.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/10-28/10722276.shtml",
-      "imageCheckedAt": "2026-10-28T11:41:29.306888+00:00",
-      "thumbnail": "data/news-images/cn-77bbb69d2b22a971cbb5.jpg",
-      "thumbnailKind": "article"
     }
   ]
 }
