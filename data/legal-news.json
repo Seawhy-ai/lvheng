@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 4,
-  "contentUpdatedAt": "2026-12-01T06:11:15.785135+00:00",
+  "newArticleCount": 2,
+  "contentUpdatedAt": "2026-12-02T02:42:08.888166+00:00",
   "latestPublishedAt": "2026-12-01",
-  "updatedAt": "2026-12-01T06:11:15.785135+00:00",
+  "updatedAt": "2026-12-02T02:42:08.888166+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -28,6 +28,23 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-01/10740551.shtml",
       "imageCheckedAt": "2026-12-01T06:11:19.394939+00:00",
       "thumbnail": "data/news-images/cn-cca6571f14b14465cf79.jpg",
+      "thumbnailKind": "article"
+    },
+    {
+      "id": "cn-acd315e112bae39f052f",
+      "title": "从严惩处！团伙用“空气币”诈骗老年人等2000多万获刑",
+      "category": "公共安全",
+      "publishedAt": "2026-12-01",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740574.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-01/10740574.shtml",
+      "imageCheckedAt": "2026-12-02T02:42:11.197162+00:00",
+      "thumbnail": "data/news-images/cn-acd315e112bae39f052f.jpg",
       "thumbnailKind": "article"
     },
     {
@@ -63,6 +80,23 @@
       "imageCheckedAt": "2026-12-01T06:11:19.515667+00:00",
       "thumbnail": "data/news-images/cn-3cdfcc89f920b59c29d4.jpg",
       "thumbnailKind": "article"
+    },
+    {
+      "id": "cn-3a477187c5e9cb9399ff",
+      "title": "江西宜春创新打造涉企维权服务机制",
+      "category": "法律争议",
+      "publishedAt": "2026-12-01",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740662.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "https://www.chinanews.com/cr/2026/1201/1807223734.JPG",
+      "imageSourceUrl": "https://www.chinanews.com.cn/txy/2026/12-01/10740662.shtml",
+      "imageCheckedAt": "2026-12-02T02:42:11.030907+00:00",
+      "thumbnail": "data/news-images/cn-3a477187c5e9cb9399ff.jpg",
+      "thumbnailKind": "photo"
     },
     {
       "id": "cn-17192a789bdea1e1a3fd",
@@ -2017,40 +2051,6 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/10-30/10723361.shtml",
       "imageCheckedAt": "2026-10-30T13:40:22.322637+00:00",
       "thumbnail": "data/news-images/cn-0ebabacd68b9330f7b05.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-e1bc6a28c7441d210800",
-      "title": "新疆兵团优化妇女儿童发展环境 全面提升维权服务质效",
-      "category": "法律争议",
-      "publishedAt": "2026-10-29",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/gn/2026/10-29/10723055.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "https://i2.chinanews.com.cn/simg/ypt/2026/261029/5c043bbd-829f-4bcd-9712-068f80a27a32_zsite.jpg",
-      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/10-29/10723055.shtml",
-      "imageCheckedAt": "2026-10-29T15:36:01.361301+00:00",
-      "thumbnail": "data/news-images/cn-e1bc6a28c7441d210800.jpg",
-      "thumbnailKind": "photo"
-    },
-    {
-      "id": "cn-af8bc187aa082e39c4df",
-      "title": "我的声音被AI“偷”走了，咋维权？",
-      "category": "数字与人格权",
-      "publishedAt": "2026-10-29",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/sh/2026/10-29/10722491.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/10-29/10722491.shtml",
-      "imageCheckedAt": "2026-10-29T01:50:24.107709+00:00",
-      "thumbnail": "data/news-images/cn-af8bc187aa082e39c4df.jpg",
       "thumbnailKind": "article"
     }
   ]
