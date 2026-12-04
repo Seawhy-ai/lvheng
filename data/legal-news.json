@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 5,
+  "newArticleCount": 0,
   "contentUpdatedAt": "2026-12-04T13:42:44.947079+00:00",
   "latestPublishedAt": "2026-12-04",
-  "updatedAt": "2026-12-04T13:42:44.947079+00:00",
+  "updatedAt": "2026-12-04T21:40:52.792418+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -59,8 +59,10 @@
       "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
       "curation": "headline",
       "imageUrl": "",
-      "imageSourceUrl": "",
-      "imageCheckedAt": "2026-12-04T13:42:49.295859+00:00"
+      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-04/10742785.shtml",
+      "imageCheckedAt": "2026-12-04T13:42:49.295859+00:00",
+      "thumbnail": "data/news-images/cn-dd3735a5d97d9f99ac14.jpg",
+      "thumbnailKind": "article"
     },
     {
       "id": "cn-6fa27b5bc3a4b6a71c53",
@@ -91,8 +93,10 @@
       "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
       "curation": "headline",
       "imageUrl": "",
-      "imageSourceUrl": "",
-      "imageCheckedAt": "2026-12-04T13:42:49.415368+00:00"
+      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/12-04/10742564.shtml",
+      "imageCheckedAt": "2026-12-04T13:42:49.415368+00:00",
+      "thumbnail": "data/news-images/cn-59212f6ad1eab0ed1587.jpg",
+      "thumbnailKind": "article"
     },
     {
       "id": "cn-50c03d0f2bf187a9d1c1",
@@ -123,8 +127,10 @@
       "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
       "curation": "headline",
       "imageUrl": "",
-      "imageSourceUrl": "",
-      "imageCheckedAt": "2026-12-04T13:42:49.621295+00:00"
+      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-04/10742671.shtml",
+      "imageCheckedAt": "2026-12-04T13:42:49.621295+00:00",
+      "thumbnail": "data/news-images/cn-2863b1b44485d8d2d12e.jpg",
+      "thumbnailKind": "article"
     },
     {
       "id": "cn-dd1cee279535bb025912",
