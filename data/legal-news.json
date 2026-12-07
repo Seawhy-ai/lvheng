@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 6,
-  "contentUpdatedAt": "2026-12-07T09:54:49.385594+00:00",
+  "newArticleCount": 2,
+  "contentUpdatedAt": "2026-12-07T23:51:15.329819+00:00",
   "latestPublishedAt": "2026-12-07",
-  "updatedAt": "2026-12-07T09:54:49.385594+00:00",
+  "updatedAt": "2026-12-07T23:51:15.329819+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -63,6 +63,40 @@
       "imageCheckedAt": "2026-12-07T09:54:52.362571+00:00",
       "thumbnail": "data/news-images/cn-767d086116a1c3c3607b.jpg",
       "thumbnailKind": "article"
+    },
+    {
+      "id": "cn-659f00673ffb8185f6eb",
+      "title": "中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
+      "category": "消费维权",
+      "publishedAt": "2026-12-07",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744393.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/cj/2026/12-07/10744393.shtml",
+      "imageCheckedAt": "2026-12-07T23:51:18.308198+00:00",
+      "thumbnail": "data/news-images/cn-659f00673ffb8185f6eb.jpg",
+      "thumbnailKind": "article"
+    },
+    {
+      "id": "cn-17e7852f9c98d0ebb60c",
+      "title": "中国海警舰艇编队在中国钓鱼岛及其附属岛屿领海内维权巡航",
+      "category": "法律争议",
+      "publishedAt": "2026-12-07",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744512.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/c1d1352b-d721-48f0-86ec-bd8cd6bdf252_zsite.jpg",
+      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/12-07/10744512.shtml",
+      "imageCheckedAt": "2026-12-07T23:51:18.520729+00:00",
+      "thumbnail": "data/news-images/cn-17e7852f9c98d0ebb60c.jpg",
+      "thumbnailKind": "photo"
     },
     {
       "id": "cn-0ee636d7cb10c9df2096",
@@ -2018,40 +2052,6 @@
       "imageCheckedAt": "2026-11-06T03:41:37.727696+00:00",
       "thumbnail": "data/news-images/cn-9ce6111271511e55a773.jpg",
       "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-93cef718490bdaba76cd",
-      "title": "中国出台检察公益诉讼法 明确可对外国组织违法行为提起公益诉讼",
-      "category": "法律争议",
-      "publishedAt": "2026-11-06",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-06/10727428.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/11-06/10727428.shtml",
-      "imageCheckedAt": "2026-11-06T11:33:30.074323+00:00",
-      "thumbnail": "data/news-images/cn-93cef718490bdaba76cd.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-8e03fad73913a680bcc8",
-      "title": "检察公益诉讼有了专门法律",
-      "category": "法律争议",
-      "publishedAt": "2026-11-06",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-06/10727043.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "https://i2.chinanews.com.cn/simg/cmshd/2026/11/06/f62776953a854949b1ec1423528d0b88.jpg",
-      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/11-06/10727043.shtml",
-      "imageCheckedAt": "2026-11-06T03:41:37.418169+00:00",
-      "thumbnail": "data/news-images/cn-8e03fad73913a680bcc8.jpg",
-      "thumbnailKind": "photo"
     }
   ]
 }
