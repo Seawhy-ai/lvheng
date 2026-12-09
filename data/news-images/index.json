@@ -1043,5 +1043,15 @@
     "id": "cn-0264427a24386e3b3c91",
     "thumbnail": "data/news-images/cn-0264427a24386e3b3c91.jpg",
     "thumbnailKind": "photo"
+  },
+  "https://www.chinanews.com.cn/gj/2026/12-09/10745330.shtml": {
+    "id": "cn-67c9e9e69947afa7fcb4",
+    "thumbnail": "data/news-images/cn-67c9e9e69947afa7fcb4.jpg",
+    "thumbnailKind": "article"
+  },
+  "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml": {
+    "id": "cn-41159bcc1eb6dd624ae0",
+    "thumbnail": "data/news-images/cn-41159bcc1eb6dd624ae0.jpg",
+    "thumbnailKind": "article"
   }
 }

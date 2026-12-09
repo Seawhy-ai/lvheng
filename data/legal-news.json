@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 0,
-  "contentUpdatedAt": "2026-12-08T10:58:14.881900+00:00",
-  "latestPublishedAt": "2026-12-08",
-  "updatedAt": "2026-12-08T22:26:13.187707+00:00",
+  "newArticleCount": 2,
+  "contentUpdatedAt": "2026-12-09T07:12:29.539339+00:00",
+  "latestPublishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09T07:12:29.539339+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -13,6 +13,40 @@
   "partial": false,
   "failedPages": 0,
   "articles": [
+    {
+      "id": "cn-67c9e9e69947afa7fcb4",
+      "title": "古巴就飞机侵犯领空向美加交涉：绝不容忍此类行为逍遥法外",
+      "category": "法律争议",
+      "publishedAt": "2026-12-09",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745330.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/gj/2026/12-09/10745330.shtml",
+      "imageCheckedAt": "2026-12-09T07:12:32.681745+00:00",
+      "thumbnail": "data/news-images/cn-67c9e9e69947afa7fcb4.jpg",
+      "thumbnailKind": "article"
+    },
+    {
+      "id": "cn-41159bcc1eb6dd624ae0",
+      "title": "九旬母亲起诉女儿要求撤销房屋赠与 法院：支持，受赠人未充分履行赡养义务",
+      "category": "财产与合同",
+      "publishedAt": "2026-12-09",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml",
+      "imageCheckedAt": "2026-12-09T07:12:32.689829+00:00",
+      "thumbnail": "data/news-images/cn-41159bcc1eb6dd624ae0.jpg",
+      "thumbnailKind": "article"
+    },
     {
       "id": "cn-b34f60bfb84cbd063cf1",
       "title": "买入45根内存条价值76万元 “爽快买家”背后暗藏诈骗链条",
@@ -2017,40 +2051,6 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/11-07/10727766.shtml",
       "imageCheckedAt": "2026-11-07T03:15:15.470408+00:00",
       "thumbnail": "data/news-images/cn-834e38923cb644a53504.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-4e3606a5bd2657858dd4",
-      "title": "刑事诉讼法修改进程引热议：把“管住权力、保障权利”落到实处",
-      "category": "公共安全",
-      "publishedAt": "2026-11-07",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-07/10727937.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/11-07/10727937.shtml",
-      "imageCheckedAt": "2026-11-07T10:26:02.406188+00:00",
-      "thumbnail": "data/news-images/cn-4e3606a5bd2657858dd4.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-1649816326cdcb66a767",
-      "title": "原创性“中国方案”→国家法律制度 检察公益诉讼法明年起施行",
-      "category": "法律争议",
-      "publishedAt": "2026-11-07",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-07/10728166.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/11-07/10728166.shtml",
-      "imageCheckedAt": "2026-11-07T16:38:28.642717+00:00",
-      "thumbnail": "data/news-images/cn-1649816326cdcb66a767.jpg",
       "thumbnailKind": "article"
     }
   ]
