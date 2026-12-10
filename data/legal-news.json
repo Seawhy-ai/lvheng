@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 7,
-  "contentUpdatedAt": "2026-12-09T22:29:42.512013+00:00",
-  "latestPublishedAt": "2026-12-09",
-  "updatedAt": "2026-12-09T22:29:42.512013+00:00",
+  "newArticleCount": 1,
+  "contentUpdatedAt": "2026-12-10T10:50:29.212668+00:00",
+  "latestPublishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10T10:50:29.212668+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -13,6 +13,23 @@
   "partial": false,
   "failedPages": 0,
   "articles": [
+    {
+      "id": "cn-32beefce57b08066a556",
+      "title": "英国起诉一名涉嫌为伊朗情报机构从事间谍活动的男子",
+      "category": "法律争议",
+      "publishedAt": "2026-12-10",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746087.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
+      "imageSourceUrl": "https://www.chinanews.com.cn/gj/2026/12-10/10746087.shtml",
+      "imageCheckedAt": "2026-12-10T10:50:33.347329+00:00",
+      "thumbnail": "data/news-images/cn-32beefce57b08066a556.jpg",
+      "thumbnailKind": "photo"
+    },
     {
       "id": "cn-fb879ef6467fdf452b3e",
       "title": "日本自民党总部及首相官邸遇袭案被告获刑15年",
@@ -25,8 +42,10 @@
       "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
       "curation": "headline",
       "imageUrl": "",
-      "imageSourceUrl": "",
-      "imageCheckedAt": "2026-12-09T22:29:45.085989+00:00"
+      "imageSourceUrl": "https://www.chinanews.com.cn/gj/2026/12-09/10745706.shtml",
+      "imageCheckedAt": "2026-12-09T22:29:45.085989+00:00",
+      "thumbnail": "data/news-images/cn-fb879ef6467fdf452b3e.jpg",
+      "thumbnailKind": "article"
     },
     {
       "id": "cn-e71d5ee165ca9ad70b56",
@@ -74,8 +93,10 @@
       "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
       "curation": "headline",
       "imageUrl": "",
-      "imageSourceUrl": "",
-      "imageCheckedAt": "2026-12-09T22:29:45.005123+00:00"
+      "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/12-09/10745628.shtml",
+      "imageCheckedAt": "2026-12-09T22:29:45.005123+00:00",
+      "thumbnail": "data/news-images/cn-8cedd002d37ac2dd30d0.jpg",
+      "thumbnailKind": "article"
     },
     {
       "id": "cn-6d189f911a7946ed646c",
@@ -2031,23 +2052,6 @@
       "imageCheckedAt": "2026-11-09T20:46:35.008017+00:00",
       "thumbnail": "data/news-images/cn-b93ff8c01e7c0e5fd03d.jpg",
       "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-62e90040ed5595192951",
-      "title": "河北邯郸凝聚“五老”银发力量巧解乡村纠纷",
-      "category": "法律争议",
-      "publishedAt": "2026-11-09",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-09/10728774.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "https://i2.chinanews.com.cn/simg/ypt/2026/261109/e53e0fd4-7cdf-4b1b-b8f2-21889298f7d0_zsite.jpg",
-      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/11-09/10728774.shtml",
-      "imageCheckedAt": "2026-11-09T09:51:26.019994+00:00",
-      "thumbnail": "data/news-images/cn-62e90040ed5595192951.jpg",
-      "thumbnailKind": "photo"
     }
   ]
 }
