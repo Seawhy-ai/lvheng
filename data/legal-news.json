@@ -1,8 +1,8 @@
 {
   "newArticleCount": 1,
-  "contentUpdatedAt": "2026-12-10T10:50:29.212668+00:00",
-  "latestPublishedAt": "2026-12-10",
-  "updatedAt": "2026-12-10T10:50:29.212668+00:00",
+  "contentUpdatedAt": "2026-12-11T04:26:36.522045+00:00",
+  "latestPublishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11T04:26:36.522045+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -13,6 +13,23 @@
   "partial": false,
   "failedPages": 0,
   "articles": [
+    {
+      "id": "cn-0dd008f3d34cf800b222",
+      "title": "特朗普签行政令：再提梁杰财遇害案，拟对严重暴力罪行未成年嫌犯按成人起诉",
+      "category": "法律争议",
+      "publishedAt": "2026-12-11",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746622.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
+      "imageSourceUrl": "https://www.chinanews.com.cn/gj/2026/12-11/10746622.shtml",
+      "imageCheckedAt": "2026-12-11T04:26:39.303972+00:00",
+      "thumbnail": "data/news-images/cn-0dd008f3d34cf800b222.jpg",
+      "thumbnailKind": "photo"
+    },
     {
       "id": "cn-32beefce57b08066a556",
       "title": "英国起诉一名涉嫌为伊朗情报机构从事间谍活动的男子",
@@ -2034,23 +2051,6 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/11-09/10728742.shtml",
       "imageCheckedAt": "2026-11-09T09:51:25.993139+00:00",
       "thumbnail": "data/news-images/cn-c78da052df79ea39f99d.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-b93ff8c01e7c0e5fd03d",
-      "title": "航司客服倒卖明星航班信息赚“外快”，获刑！",
-      "category": "公共安全",
-      "publishedAt": "2026-11-09",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/fz/2026/11-09/10729007.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/11-09/10729007.shtml",
-      "imageCheckedAt": "2026-11-09T20:46:35.008017+00:00",
-      "thumbnail": "data/news-images/cn-b93ff8c01e7c0e5fd03d.jpg",
       "thumbnailKind": "article"
     }
   ]
