@@ -1098,5 +1098,40 @@
     "id": "cn-0dd008f3d34cf800b222",
     "thumbnail": "data/news-images/cn-0dd008f3d34cf800b222.jpg",
     "thumbnailKind": "photo"
+  },
+  "https://www.chinanews.com.cn/cj/2026/12-11/10746853.shtml": {
+    "id": "cn-f3f97940f8eeac1f8ebe",
+    "thumbnail": "data/news-images/cn-f3f97940f8eeac1f8ebe.jpg",
+    "thumbnailKind": "photo"
+  },
+  "https://www.chinanews.com.cn/cj/2026/12-11/10747014.shtml": {
+    "id": "cn-efc7e8bd4c3736927256",
+    "thumbnail": "data/news-images/cn-efc7e8bd4c3736927256.jpg",
+    "thumbnailKind": "photo"
+  },
+  "https://www.chinanews.com.cn/cj/2026/12-11/10747255.shtml": {
+    "id": "cn-bab570f5961eea624b7a",
+    "thumbnail": "data/news-images/cn-bab570f5961eea624b7a.jpg",
+    "thumbnailKind": "photo"
+  },
+  "https://www.chinanews.com.cn/fz/2026/12-11/10746844.shtml": {
+    "id": "cn-9f80a55f24a677d65745",
+    "thumbnail": "data/news-images/cn-9f80a55f24a677d65745.jpg",
+    "thumbnailKind": "photo"
+  },
+  "https://www.chinanews.com.cn/cj/2026/12-11/10746990.shtml": {
+    "id": "cn-7a33946bacf1c0de0e11",
+    "thumbnail": "data/news-images/cn-7a33946bacf1c0de0e11.jpg",
+    "thumbnailKind": "photo"
+  },
+  "https://www.chinanews.com.cn/fz/2026/12-11/10746832.shtml": {
+    "id": "cn-1045fdae88832d115c63",
+    "thumbnail": "data/news-images/cn-1045fdae88832d115c63.jpg",
+    "thumbnailKind": "photo"
+  },
+  "https://www.chinanews.com.cn/cj/2026/12-11/10747004.shtml": {
+    "id": "cn-0229636ead778ff4633b",
+    "thumbnail": "data/news-images/cn-0229636ead778ff4633b.jpg",
+    "thumbnailKind": "photo"
   }
 }
