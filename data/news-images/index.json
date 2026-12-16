@@ -1193,5 +1193,55 @@
     "id": "cn-3125c8b8bb84dd48f91c",
     "thumbnail": "data/news-images/cn-3125c8b8bb84dd48f91c.jpg",
     "thumbnailKind": "article"
+  },
+  "https://www.chinanews.com.cn/ll/2026/12-16/10749709.shtml": {
+    "id": "cn-fc8b469f93b1edcce9ae",
+    "thumbnail": "data/news-images/cn-fc8b469f93b1edcce9ae.png",
+    "thumbnailKind": "photo"
+  },
+  "https://www.chinanews.com.cn/fz/2026/12-16/10749653.shtml": {
+    "id": "cn-de77b5812daba31ef22c",
+    "thumbnail": "data/news-images/cn-de77b5812daba31ef22c.jpg",
+    "thumbnailKind": "article"
+  },
+  "https://www.chinanews.com.cn/cj/2026/12-16/10749643.shtml": {
+    "id": "cn-c90483ac583cc75f4329",
+    "thumbnail": "data/news-images/cn-c90483ac583cc75f4329.jpg",
+    "thumbnailKind": "article"
+  },
+  "https://www.chinanews.com.cn/sh/2026/12-16/10749806.shtml": {
+    "id": "cn-c1e597cf1add85f80044",
+    "thumbnail": "data/news-images/cn-c1e597cf1add85f80044.jpg",
+    "thumbnailKind": "article"
+  },
+  "https://www.chinanews.com.cn/sh/2026/12-16/10749624.shtml": {
+    "id": "cn-95970cec07127b7f7090",
+    "thumbnail": "data/news-images/cn-95970cec07127b7f7090.jpg",
+    "thumbnailKind": "photo"
+  },
+  "https://www.chinanews.com.cn/gn/2026/12-16/10749602.shtml": {
+    "id": "cn-829f59dc1fd50a8e9df0",
+    "thumbnail": "data/news-images/cn-829f59dc1fd50a8e9df0.jpg",
+    "thumbnailKind": "article"
+  },
+  "https://www.chinanews.com.cn/fz/2026/12-16/10749531.shtml": {
+    "id": "cn-6ee48f3c41196ec73c88",
+    "thumbnail": "data/news-images/cn-6ee48f3c41196ec73c88.jpg",
+    "thumbnailKind": "article"
+  },
+  "https://www.chinanews.com.cn/fz/2026/12-16/10749489.shtml": {
+    "id": "cn-63c97ef25eb3383a54b6",
+    "thumbnail": "data/news-images/cn-63c97ef25eb3383a54b6.jpg",
+    "thumbnailKind": "article"
+  },
+  "https://www.chinanews.com.cn/cj/2026/12-16/10749522.shtml": {
+    "id": "cn-4bf7bd3e3caf99e8f24d",
+    "thumbnail": "data/news-images/cn-4bf7bd3e3caf99e8f24d.jpg",
+    "thumbnailKind": "article"
+  },
+  "https://www.chinanews.com.cn/gn/2026/12-16/10749823.shtml": {
+    "id": "cn-3291564c857ff7ce0252",
+    "thumbnail": "data/news-images/cn-3291564c857ff7ce0252.jpg",
+    "thumbnailKind": "photo"
   }
 }
