@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 6,
-  "contentUpdatedAt": "2026-12-18T08:53:23.192271+00:00",
+  "newArticleCount": 1,
+  "contentUpdatedAt": "2026-12-18T15:47:47.899343+00:00",
   "latestPublishedAt": "2026-12-18",
-  "updatedAt": "2026-12-18T08:53:23.192271+00:00",
+  "updatedAt": "2026-12-18T15:47:47.899343+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -97,6 +97,23 @@
       "imageCheckedAt": "2026-12-18T08:53:26.894427+00:00",
       "thumbnail": "data/news-images/cn-29c10f3c2926e378a4f4.jpg",
       "thumbnailKind": "article"
+    },
+    {
+      "id": "cn-052cfca43335f9017a35",
+      "title": "纽约地铁两名青少年涉持刀抢劫被起诉 特朗普称纽约、芝加哥和洛杉矶面临“犯罪浪潮”",
+      "category": "法律争议",
+      "publishedAt": "2026-12-18",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751165.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/18/de0070ea4fb7415e996c43d3b5f40ad5.png",
+      "imageSourceUrl": "https://www.chinanews.com.cn/gj/2026/12-18/10751165.shtml",
+      "imageCheckedAt": "2026-12-18T15:47:51.235186+00:00",
+      "thumbnail": "data/news-images/cn-052cfca43335f9017a35.png",
+      "thumbnailKind": "photo"
     },
     {
       "id": "cn-031e681717b022a6c8e9",
@@ -2035,23 +2052,6 @@
       "imageCheckedAt": "2026-11-25T14:59:56.566548+00:00",
       "thumbnail": "data/news-images/cn-6372370fd560dd8ad154.jpg",
       "thumbnailKind": "photo"
-    },
-    {
-      "id": "cn-4049f10ce15fdef8fe70",
-      "title": "广东三部门联合发布通告 依法严厉打击拒不执行判决、裁定犯罪",
-      "category": "法律争议",
-      "publishedAt": "2026-11-25",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-25/10737728.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737728.shtml",
-      "imageCheckedAt": "2026-11-25T14:59:56.803900+00:00",
-      "thumbnail": "data/news-images/cn-4049f10ce15fdef8fe70.jpg",
-      "thumbnailKind": "article"
     }
   ]
 }
