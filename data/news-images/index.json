@@ -1308,5 +1308,10 @@
     "id": "cn-682ce4027840a1c977e9",
     "thumbnail": "data/news-images/cn-682ce4027840a1c977e9.jpg",
     "thumbnailKind": "article"
+  },
+  "https://www.chinanews.com.cn/sh/2026/12-19/10751648.shtml": {
+    "id": "cn-33aee4e1ddec102b4a8e",
+    "thumbnail": "data/news-images/cn-33aee4e1ddec102b4a8e.jpg",
+    "thumbnailKind": "photo"
   }
 }

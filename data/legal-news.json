@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 2,
-  "contentUpdatedAt": "2026-12-19T05:18:09.748550+00:00",
+  "newArticleCount": 1,
+  "contentUpdatedAt": "2026-12-19T11:01:49.836166+00:00",
   "latestPublishedAt": "2026-12-19",
-  "updatedAt": "2026-12-19T05:18:09.748550+00:00",
+  "updatedAt": "2026-12-19T11:01:49.836166+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -46,6 +46,23 @@
       "imageCheckedAt": "2026-12-19T05:18:12.698014+00:00",
       "thumbnail": "data/news-images/cn-682ce4027840a1c977e9.jpg",
       "thumbnailKind": "article"
+    },
+    {
+      "id": "cn-33aee4e1ddec102b4a8e",
+      "title": "琼州海峡水上“一站式”多元解纷中心揭牌成立 快速调处商渔纠纷",
+      "category": "法律争议",
+      "publishedAt": "2026-12-19",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751648.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "https://i2.chinanews.com.cn/simg/ypt/2026/261219/6bcd03f9-8558-4178-8324-ccd91884095b_zsite.jpg",
+      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-19/10751648.shtml",
+      "imageCheckedAt": "2026-12-19T11:01:53.261714+00:00",
+      "thumbnail": "data/news-images/cn-33aee4e1ddec102b4a8e.jpg",
+      "thumbnailKind": "photo"
     },
     {
       "id": "cn-d78fb6c987ddaf72431f",
@@ -2034,23 +2051,6 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/11-25/10737624.shtml",
       "imageCheckedAt": "2026-11-25T14:59:56.156080+00:00",
       "thumbnail": "data/news-images/cn-841fcfea49eca702b7c3.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-828528feb1a7a9aab19c",
-      "title": "劳动者权益保障写入检察公益诉讼法，意味着什么？",
-      "category": "劳动权益",
-      "publishedAt": "2026-11-25",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/fz/2026/11-25/10737495.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/11-25/10737495.shtml",
-      "imageCheckedAt": "2026-11-25T14:59:56.107410+00:00",
-      "thumbnail": "data/news-images/cn-828528feb1a7a9aab19c.jpg",
       "thumbnailKind": "article"
     }
   ]
