@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 0,
-  "contentUpdatedAt": "2026-12-19T15:55:17.442897+00:00",
-  "latestPublishedAt": "2026-12-19",
-  "updatedAt": "2026-12-21T01:34:46.180335+00:00",
+  "newArticleCount": 1,
+  "contentUpdatedAt": "2026-12-21T07:55:50.542234+00:00",
+  "latestPublishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21T07:55:50.542234+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -13,6 +13,23 @@
   "partial": false,
   "failedPages": 0,
   "articles": [
+    {
+      "id": "cn-d78315844ea907ed1224",
+      "title": "严打医保诈骗 上海警方查获万余盒“回流药”",
+      "category": "公共安全",
+      "publishedAt": "2026-12-21",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752303.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/12-21/10752303.shtml",
+      "imageCheckedAt": "2026-12-21T07:55:53.510403+00:00",
+      "thumbnail": "data/news-images/cn-d78315844ea907ed1224.jpg",
+      "thumbnailKind": "article"
+    },
     {
       "id": "cn-bd19de1015837da2d03a",
       "title": "业委会被判侵权 诉讼费该谁出？律师解答",
@@ -2034,23 +2051,6 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/11-25/10737574.shtml",
       "imageCheckedAt": "2026-11-25T14:59:56.178248+00:00",
       "thumbnail": "data/news-images/cn-ea4e97e0562ba2220f4d.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-968a78c91563b7935bdf",
-      "title": "伪造身份多线布设婚恋骗局 男子因犯诈骗罪获刑",
-      "category": "公共安全",
-      "publishedAt": "2026-11-25",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/fz/2026/11-25/10737580.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/11-25/10737580.shtml",
-      "imageCheckedAt": "2026-11-25T14:59:56.576011+00:00",
-      "thumbnail": "data/news-images/cn-968a78c91563b7935bdf.jpg",
       "thumbnailKind": "article"
     }
   ]
