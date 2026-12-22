@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 0,
-  "contentUpdatedAt": "2026-12-21T17:56:33.297069+00:00",
-  "latestPublishedAt": "2026-12-21",
-  "updatedAt": "2026-12-22T07:05:03.820457+00:00",
+  "newArticleCount": 2,
+  "contentUpdatedAt": "2026-12-22T15:01:31.259059+00:00",
+  "latestPublishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22T15:01:31.259059+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -13,6 +13,40 @@
   "partial": false,
   "failedPages": 0,
   "articles": [
+    {
+      "id": "cn-abe511b4e70de380b829",
+      "title": "广西开展建筑农民工、环卫工人群体欠薪治理",
+      "category": "劳动权益",
+      "publishedAt": "2026-12-22",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753163.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-22/10753163.shtml",
+      "imageCheckedAt": "2026-12-22T15:01:34.105143+00:00",
+      "thumbnail": "data/news-images/cn-abe511b4e70de380b829.jpg",
+      "thumbnailKind": "article"
+    },
+    {
+      "id": "cn-05ed277eb5ca577c78d5",
+      "title": "虚构订单走私货物超32亿元 一跨境电商平台被判罚金5亿元、12人获刑",
+      "category": "数字与人格权",
+      "publishedAt": "2026-12-22",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752928.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-22/10752928.shtml",
+      "imageCheckedAt": "2026-12-22T15:01:34.285830+00:00",
+      "thumbnail": "data/news-images/cn-05ed277eb5ca577c78d5.jpg",
+      "thumbnailKind": "article"
+    },
     {
       "id": "cn-dda876f1f9b2852deda6",
       "title": "中国最高法发布涉外司法解释 涉“海淘”消费者维权等",
@@ -2017,40 +2051,6 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/cul/2026/11-26/10738017.shtml",
       "imageCheckedAt": "2026-11-26T15:49:12.301560+00:00",
       "thumbnail": "data/news-images/cn-4a57934621272896a3ce.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-1e424876e6e438d3971c",
-      "title": "中方：日本船只非法侵闯钓鱼岛领海严重侵犯中国主权",
-      "category": "法律争议",
-      "publishedAt": "2026-11-26",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-26/10738113.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "https://i2.chinanews.com.cn/simg/cmshd/2026/11/26/3f69c026c1f24c02a8ce0edd2d3c3612.jpg",
-      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/11-26/10738113.shtml",
-      "imageCheckedAt": "2026-11-26T15:49:12.709633+00:00",
-      "thumbnail": "data/news-images/cn-1e424876e6e438d3971c.jpg",
-      "thumbnailKind": "photo"
-    },
-    {
-      "id": "cn-00f2d6799c88fa8a4790",
-      "title": "马来西亚诈骗受害者人均损失首次位列亚洲前七",
-      "category": "公共安全",
-      "publishedAt": "2026-11-26",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-26/10738451.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/gj/2026/11-26/10738451.shtml",
-      "imageCheckedAt": "2026-11-26T15:49:12.375086+00:00",
-      "thumbnail": "data/news-images/cn-00f2d6799c88fa8a4790.jpg",
       "thumbnailKind": "article"
     }
   ]
