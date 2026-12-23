@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 0,
-  "contentUpdatedAt": "2026-12-22T15:01:31.259059+00:00",
-  "latestPublishedAt": "2026-12-22",
-  "updatedAt": "2026-12-22T20:52:07.307585+00:00",
+  "newArticleCount": 1,
+  "contentUpdatedAt": "2026-12-23T01:25:46.892010+00:00",
+  "latestPublishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23T01:25:46.892010+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -13,6 +13,23 @@
   "partial": false,
   "failedPages": 0,
   "articles": [
+    {
+      "id": "cn-3454e18cc040cc168a3c",
+      "title": "“垂钓兑奖”背后暗藏赌局 9名被告人因犯开设赌场罪被判刑",
+      "category": "公共安全",
+      "publishedAt": "2026-12-23",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753253.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-23/10753253.shtml",
+      "imageCheckedAt": "2026-12-23T01:25:49.575034+00:00",
+      "thumbnail": "data/news-images/cn-3454e18cc040cc168a3c.jpg",
+      "thumbnailKind": "article"
+    },
     {
       "id": "cn-abe511b4e70de380b829",
       "title": "广西开展建筑农民工、环卫工人群体欠薪治理",
@@ -2034,23 +2051,6 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/11-26/10738208.shtml",
       "imageCheckedAt": "2026-11-26T15:49:12.538899+00:00",
       "thumbnail": "data/news-images/cn-68fe55f90175650ed008.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-4a57934621272896a3ce",
-      "title": "肖像侵权不认“似像非像”，AI融脸须守法律红线",
-      "category": "数字与人格权",
-      "publishedAt": "2026-11-26",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/cul/2026/11-26/10738017.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/cul/2026/11-26/10738017.shtml",
-      "imageCheckedAt": "2026-11-26T15:49:12.301560+00:00",
-      "thumbnail": "data/news-images/cn-4a57934621272896a3ce.jpg",
       "thumbnailKind": "article"
     }
   ]
