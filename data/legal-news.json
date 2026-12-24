@@ -1,8 +1,8 @@
 {
   "newArticleCount": 3,
-  "contentUpdatedAt": "2026-12-24T08:55:07.188807+00:00",
+  "contentUpdatedAt": "2026-12-24T16:32:57.616919+00:00",
   "latestPublishedAt": "2026-12-24",
-  "updatedAt": "2026-12-24T08:55:07.188807+00:00",
+  "updatedAt": "2026-12-24T16:32:57.616919+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -42,8 +42,27 @@
       "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
       "curation": "headline",
       "imageUrl": "",
-      "imageSourceUrl": "",
-      "imageCheckedAt": "2026-12-24T08:55:10.776881+00:00"
+      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/12-24/10754098.shtml",
+      "imageCheckedAt": "2026-12-24T08:55:10.776881+00:00",
+      "thumbnail": "data/news-images/cn-92889b8344088bcd04d0.jpg",
+      "thumbnailKind": "article"
+    },
+    {
+      "id": "cn-6e346554db24af797143",
+      "title": "哈萨克斯坦今年拦截逾1.18亿通诈骗电话 强化金融机构赔偿责任",
+      "category": "公共安全",
+      "publishedAt": "2026-12-24",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754402.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/gj/2026/12-24/10754402.shtml",
+      "imageCheckedAt": "2026-12-24T16:32:59.967135+00:00",
+      "thumbnail": "data/news-images/cn-6e346554db24af797143.jpg",
+      "thumbnailKind": "article"
     },
     {
       "id": "cn-5345b9662a5a4efc0cbc",
@@ -60,6 +79,40 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/12-24/10754104.shtml",
       "imageCheckedAt": "2026-12-24T08:55:10.448776+00:00",
       "thumbnail": "data/news-images/cn-5345b9662a5a4efc0cbc.jpg",
+      "thumbnailKind": "article"
+    },
+    {
+      "id": "cn-394abcc925ff2f2d79b0",
+      "title": "中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议",
+      "category": "法律争议",
+      "publishedAt": "2026-12-24",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754213.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/24/8255d49da35d458f820d09e493c0edb6.jpg",
+      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/12-24/10754213.shtml",
+      "imageCheckedAt": "2026-12-24T16:33:00.249332+00:00",
+      "thumbnail": "data/news-images/cn-394abcc925ff2f2d79b0.jpg",
+      "thumbnailKind": "photo"
+    },
+    {
+      "id": "cn-2e096c798a63f6acef52",
+      "title": "最高人民法院、国家金融监督管理总局联合发布金融领域纠纷多元化解典型案例",
+      "category": "法律争议",
+      "publishedAt": "2026-12-24",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754254.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "",
+      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/12-24/10754254.shtml",
+      "imageCheckedAt": "2026-12-24T16:33:00.005486+00:00",
+      "thumbnail": "data/news-images/cn-2e096c798a63f6acef52.jpg",
       "thumbnailKind": "article"
     },
     {
@@ -1999,57 +2052,6 @@
       "imageCheckedAt": "2026-11-27T19:01:29.076058+00:00",
       "thumbnail": "data/news-images/cn-e6095cdc9debf4c4e766.jpg",
       "thumbnailKind": "photo"
-    },
-    {
-      "id": "cn-caa70c9007b2b78f7c09",
-      "title": "合计判赔4.92亿！牛奶包装盒为何牵出巨额赔偿？",
-      "category": "法律争议",
-      "publishedAt": "2026-11-27",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/fz/2026/11-27/10738783.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/11-27/10738783.shtml",
-      "imageCheckedAt": "2026-11-27T09:08:01.622859+00:00",
-      "thumbnail": "data/news-images/cn-caa70c9007b2b78f7c09.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-af1594803f56b95fdf2f",
-      "title": "最高人民法院发布人民法院治理欠薪典型案例",
-      "category": "劳动权益",
-      "publishedAt": "2026-11-27",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-27/10738746.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/gn/2026/11-27/10738746.shtml",
-      "imageCheckedAt": "2026-11-27T09:08:01.877503+00:00",
-      "thumbnail": "data/news-images/cn-af1594803f56b95fdf2f.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-96d6aac04acd83c50a45",
-      "title": "偷渡出境搞“裸聊”敲诈 恶势力集团首要分子获刑20年",
-      "category": "公共安全",
-      "publishedAt": "2026-11-27",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-27/10738985.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/11-27/10738985.shtml",
-      "imageCheckedAt": "2026-11-27T19:01:29.082567+00:00",
-      "thumbnail": "data/news-images/cn-96d6aac04acd83c50a45.jpg",
-      "thumbnailKind": "article"
     }
   ]
 }
