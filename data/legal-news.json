@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 0,
-  "contentUpdatedAt": "2026-12-28T19:08:49.931078+00:00",
-  "latestPublishedAt": "2026-12-28",
-  "updatedAt": "2026-12-29T02:27:11.478423+00:00",
+  "newArticleCount": 1,
+  "contentUpdatedAt": "2026-12-29T10:03:37.495463+00:00",
+  "latestPublishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29T10:03:37.495463+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -13,6 +13,23 @@
   "partial": false,
   "failedPages": 0,
   "articles": [
+    {
+      "id": "cn-824f729536592e8aaff4",
+      "title": "聚焦商标民事纠纷等法律适用问题 最高法发布司法解释",
+      "category": "法律争议",
+      "publishedAt": "2026-12-29",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-29/10756436.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
+      "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/12-29/10756436.shtml",
+      "imageCheckedAt": "2026-12-29T10:03:40.412221+00:00",
+      "thumbnail": "data/news-images/cn-824f729536592e8aaff4.jpg",
+      "thumbnailKind": "photo"
+    },
     {
       "id": "cn-8b5d369efbf272cede64",
       "title": "刑事诉讼法修正草案二审稿进一步完善诉讼程序",
@@ -2034,23 +2051,6 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/12-02/10741274.shtml",
       "imageCheckedAt": "2026-12-03T01:06:44.720842+00:00",
       "thumbnail": "data/news-images/cn-3b0a2e93721e69525ff6.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-2237c449fe639aba197e",
-      "title": "揭底“稀释债权型”虚假诉讼案：即将进账两千万，冒出一堆“债权人”",
-      "category": "法律争议",
-      "publishedAt": "2026-12-02",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-02/10741312.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/12-02/10741312.shtml",
-      "imageCheckedAt": "2026-12-03T01:06:44.731791+00:00",
-      "thumbnail": "data/news-images/cn-2237c449fe639aba197e.jpg",
       "thumbnailKind": "article"
     }
   ]
