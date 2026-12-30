@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 1,
-  "contentUpdatedAt": "2026-12-30T03:45:43.482572+00:00",
+  "newArticleCount": 2,
+  "contentUpdatedAt": "2026-12-30T11:21:02.173574+00:00",
   "latestPublishedAt": "2026-12-30",
-  "updatedAt": "2026-12-30T03:45:43.482572+00:00",
+  "updatedAt": "2026-12-30T11:21:02.173574+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -13,6 +13,40 @@
   "partial": false,
   "failedPages": 0,
   "articles": [
+    {
+      "id": "cn-ee083646e9617b541faf",
+      "title": "明晰纠纷裁判尺度 规范航空业态发展",
+      "category": "法律争议",
+      "publishedAt": "2026-12-30",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757264.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
+      "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/12-30/10757264.shtml",
+      "imageCheckedAt": "2026-12-30T11:21:06.005172+00:00",
+      "thumbnail": "data/news-images/cn-ee083646e9617b541faf.jpg",
+      "thumbnailKind": "photo"
+    },
+    {
+      "id": "cn-77f91aaa2beb138acff6",
+      "title": "男子拒绝救助后病亡，家属索赔被驳回",
+      "category": "法律争议",
+      "publishedAt": "2026-12-30",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757294.shtml",
+      "summary": "",
+      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
+      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
+      "curation": "headline",
+      "imageUrl": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
+      "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/12-30/10757294.shtml",
+      "imageCheckedAt": "2026-12-30T11:21:05.989287+00:00",
+      "thumbnail": "data/news-images/cn-77f91aaa2beb138acff6.jpg",
+      "thumbnailKind": "photo"
+    },
     {
       "id": "cn-6c2275211887b43d9fe1",
       "title": "“直播陪跑”未达预期效果，能否主张退费？法院判了",
@@ -2017,40 +2051,6 @@
       "imageSourceUrl": "https://www.chinanews.com.cn/fz/2026/12-02/10741286.shtml",
       "imageCheckedAt": "2026-12-03T01:06:44.414964+00:00",
       "thumbnail": "data/news-images/cn-cd0cb1ef216206db5157.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-bc9291df18d81aa88ef7",
-      "title": "宁夏出台17条举措 非工程领域欠薪治理有章可循",
-      "category": "劳动权益",
-      "publishedAt": "2026-12-02",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741721.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-02/10741721.shtml",
-      "imageCheckedAt": "2026-12-03T01:06:44.181967+00:00",
-      "thumbnail": "data/news-images/cn-bc9291df18d81aa88ef7.jpg",
-      "thumbnailKind": "article"
-    },
-    {
-      "id": "cn-7c4562f2aeddf3e395a4",
-      "title": "转卖亡夫剩余止痛药牟利 女子获刑六个月",
-      "category": "公共安全",
-      "publishedAt": "2026-12-02",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741281.shtml",
-      "summary": "",
-      "eventNote": "日期为报道日期，事件发生时间和案件进展请查看原文。",
-      "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
-      "curation": "headline",
-      "imageUrl": "",
-      "imageSourceUrl": "https://www.chinanews.com.cn/sh/2026/12-02/10741281.shtml",
-      "imageCheckedAt": "2026-12-03T01:06:44.481073+00:00",
-      "thumbnail": "data/news-images/cn-7c4562f2aeddf3e395a4.jpg",
       "thumbnailKind": "article"
     }
   ]
