@@ -1,8 +1,8 @@
 {
-  "newArticleCount": 1,
+  "newArticleCount": 0,
   "contentUpdatedAt": "2027-01-02T06:29:15.542818+00:00",
   "latestPublishedAt": "2027-01-02",
-  "updatedAt": "2027-01-02T06:29:15.542818+00:00",
+  "updatedAt": "2027-01-02T14:05:34.769603+00:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -25,8 +25,10 @@
       "question": "争议双方各自主张什么？还需要哪些事实和证据才能作出判断？",
       "curation": "headline",
       "imageUrl": "",
-      "imageSourceUrl": "",
-      "imageCheckedAt": "2027-01-02T06:29:18.201389+00:00"
+      "imageSourceUrl": "https://www.chinanews.com.cn/gj/2027/01-02/10758866.shtml",
+      "imageCheckedAt": "2027-01-02T06:29:18.201389+00:00",
+      "thumbnail": "data/news-images/cn-68ad016148c2006e7d0b.jpg",
+      "thumbnailKind": "article"
     },
     {
       "id": "cn-e8dbac9bff7890a103e2",
